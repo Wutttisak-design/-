@@ -1,0 +1,2028 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1">
+<title>📋 คลังพัสดุ</title>
+<link rel="apple-touch-icon" href="data:image/png;base64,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">
+<link rel="icon" type="image/png" href="data:image/png;base64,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">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="คลังพัสดุ">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Kanit:wght@400;500;600;700&family=Sarabun:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* ============ TOKENS ============ */
+:root{
+  --mint-bg: #EAF7F0;
+  --teal: #1E8C7A;
+  --teal-deep: #0F5C50;
+  --teal-light: #DCF3EC;
+  --coral: #FF8B6B;
+  --coral-deep: #E8703F;
+  --red: #FF5A5F;
+  --red-bg: #FFE7E8;
+  --orange: #FFA94D;
+  --orange-bg: #FFF3E0;
+  --green: #40B05C;
+  --green-bg: #E7F8EC;
+  --purple: #8B5CF6;
+  --purple-bg: #F1EAFE;
+  --purple-deep: #6D28D9;
+  --ink: #2D3436;
+  --ink-soft: #6B7A78;
+  --white: #FFFFFF;
+  --line: #DCEAE6;
+  --radius: 20px;
+  --shadow: 0 8px 24px rgba(30, 140, 122, 0.12);
+}
+
+*{ box-sizing: border-box; }
+html, body{
+  margin:0; padding:0;
+  font-family: 'Sarabun', sans-serif;
+  background: var(--mint-bg);
+  color: var(--ink);
+  font-size: 16px;
+  -webkit-tap-highlight-color: transparent;
+}
+h1,h2,h3,.brand span{ font-family:'Kanit', sans-serif; }
+.hidden{ display:none !important; }
+button{ font-family:'Sarabun', sans-serif; cursor:pointer; }
+input, select{ font-family:'Sarabun', sans-serif; }
+
+/* ============ BUTTONS ============ */
+.btn{
+  border:none; border-radius: 999px; padding: 12px 22px;
+  font-size: 15px; font-weight: 700; transition: transform .15s cubic-bezier(.34,1.56,.64,1), box-shadow .15s, background .15s;
+}
+.btn:active{ transform: scale(0.94); }
+.btn:hover{ transform: translateY(-1px); }
+.btn-primary{ background: var(--teal); color:#fff; box-shadow: 0 4px 14px rgba(30,140,122,.35); }
+.btn-primary:hover{ background: var(--teal-deep); }
+.btn-ghost{ background: var(--white); color: var(--teal-deep); border:2px solid var(--teal-light); }
+.btn-ghost:hover{ background: var(--teal-light); }
+.btn-block{ width:100%; margin-top: 8px; }
+.btn-row{ display:flex; gap:10px; margin-top:14px; flex-wrap:wrap; }
+.btn-danger-mini{
+  background: var(--red-bg); color:#B23A3E; border:none; border-radius:8px;
+  padding: 6px 10px; font-size: 13px; font-weight:600;
+}
+
+/* ============ CUTE BADGE (mascot bubble) ============ */
+.cute-badge{
+  display:flex; align-items:center; justify-content:center;
+  background: linear-gradient(145deg, #B8ECD9, #DCF3EC);
+  border-radius: 50%;
+  box-shadow: 0 4px 14px rgba(30,140,122,.25), inset 0 2px 4px rgba(255,255,255,.6);
+  flex-shrink:0;
+}
+.cute-badge-lg{ width:76px; height:76px; font-size:40px; margin: 0 auto 6px; animation: bounce-in .5s cubic-bezier(.34,1.56,.64,1); }
+.cute-badge-sm{ width:38px; height:38px; font-size:20px; }
+@keyframes bounce-in{
+  0%{ transform: scale(0.4); opacity:0; }
+  60%{ transform: scale(1.12); opacity:1; }
+  100%{ transform: scale(1); }
+}
+
+/* ============ LOGIN ============ */
+.login-wrap{
+  min-height: 100vh; display:flex; align-items:center; justify-content:center;
+  padding: 24px;
+  background: radial-gradient(circle at 15% 15%, #D6F5E8 0%, var(--mint-bg) 45%, var(--mint-bg) 100%);
+  position: relative; overflow:hidden;
+}
+.login-wrap::before, .login-wrap::after{
+  content:''; position:absolute; border-radius:50%; opacity:.5; filter: blur(2px);
+}
+.login-wrap::before{ width:180px; height:180px; background: #FFD9CF; top:-40px; right:-40px; }
+.login-wrap::after{ width:140px; height:140px; background: #B8ECD9; bottom:-30px; left:-30px; }
+.login-card{
+  background: var(--white); border-radius: 28px; box-shadow: var(--shadow);
+  padding: 40px 36px; max-width: 420px; width:100%; text-align:center;
+  position: relative; z-index:1;
+}
+.login-emblem{ display:flex; justify-content:center; margin-bottom: 12px; }
+.login-card h1{ margin: 4px 0 4px; font-size: 26px; color: var(--teal-deep); }
+.login-sub{ color: var(--ink-soft); margin: 0 0 24px; font-size: 14.5px; }
+.login-card form{ text-align:left; }
+.field-label{ display:block; font-size: 13.5px; font-weight:600; color: var(--teal-deep); margin: 14px 0 6px; }
+.login-card input, .field input, .field select{
+  width:100%; padding: 13px 16px; border-radius: 16px; border: 2px solid var(--line);
+  font-size: 15px; outline:none; transition: border-color .15s, box-shadow .15s; background:#fff; color: var(--ink);
+}
+.login-card input:focus, .field input:focus, .field select:focus{ border-color: var(--teal); box-shadow: 0 0 0 4px rgba(30,140,122,.12); }
+.login-note{ font-size: 12.5px; color: var(--ink-soft); margin-top: 20px; line-height:1.5; }
+.login-loading{ font-size: 13.5px; color: var(--teal-deep); font-weight:600; margin-top: 14px; }
+
+/* ============ APP LAYOUT ============ */
+.app-wrap{ display:flex; min-height: 100vh; }
+.sidebar{
+  width: 230px; background: var(--teal-deep); color: #fff; padding: 20px 14px;
+  display:flex; flex-direction:column; gap: 6px; position: fixed; top:0; left:0; bottom:0;
+  z-index: 40; transition: transform .25s ease;
+}
+.brand{ display:flex; align-items:center; gap:10px; padding: 8px 8px 20px; color:#fff; font-weight:700; font-size:16px; }
+.nav-btn{
+  display:flex; align-items:center; gap:10px; background:transparent; color: #D9EDE8;
+  border:none; border-radius: 16px; padding: 13px 16px; font-size: 15px; font-weight:600;
+  text-align:left; width:100%; transition: background .15s, color .15s, transform .15s; position:relative;
+}
+.nav-ic{ font-size: 19px; width:22px; text-align:center; }
+.nav-btn:hover{ background: rgba(255,255,255,.08); color:#fff; }
+.nav-btn.active{ background: var(--coral); color:#fff; box-shadow: 0 4px 14px rgba(255,139,107,.45); transform: scale(1.02); }
+.sidebar-spacer{ flex:1; }
+.logout-btn{ color:#FFD9CF; }
+.logout-btn:hover{ background: rgba(255,90,95,.2); }
+.nav-badge{
+  margin-left:auto; background: var(--red); color:#fff; font-size:12px; font-weight:700;
+  border-radius:999px; padding: 2px 8px; line-height:1.4;
+}
+.sync-status{
+  display:flex; align-items:center; gap:8px; padding: 10px 14px; font-size:12.5px; color:#B9DCD3;
+}
+.sync-dot{ width:8px; height:8px; border-radius:50%; background:#B9DCD3; flex-shrink:0; }
+.sync-status.sync-ok .sync-dot{ background: #6EE7B7; }
+.sync-status.sync-off .sync-dot{ background: #9CA8A6; }
+.topbar-badge{
+  margin-left:auto; background: var(--red); color:#fff; font-size:12px; font-weight:700;
+  border-radius:999px; padding: 2px 9px;
+}
+
+.topbar{
+  display:none; position: fixed; top:0; left:0; right:0; height:58px; background:#fff;
+  align-items:center; padding: 0 16px; box-shadow: 0 2px 10px rgba(0,0,0,.06); z-index: 30; gap:12px;
+}
+.hamburger{ background:none; border:none; font-size:24px; color: var(--teal-deep); }
+.topbar-ward{ display:flex; flex-direction:column; line-height:1.2; }
+.topbar-ward #ward-name-display{ font-weight:700; font-family:'Kanit',sans-serif; color: var(--teal-deep); font-size:14.5px; }
+.topbar-email{ font-size:11.5px; color: var(--ink-soft); }
+.sidebar-overlay{ display:none; position: fixed; inset:0; background: rgba(0,0,0,.35); z-index: 35; }
+
+.main-content{ margin-left: 230px; padding: 28px 32px 60px; flex:1; max-width: 1180px; }
+
+.view{ display:none; animation: fadeIn .2s ease; }
+.view.active{ display:block; }
+@keyframes fadeIn{ from{opacity:0; transform: translateY(4px);} to{opacity:1; transform:none;} }
+
+.view-header{ display:flex; align-items:flex-end; justify-content:space-between; gap: 16px; margin-bottom: 22px; flex-wrap:wrap; }
+.view-header h2{ margin:0 0 4px; color: var(--teal-deep); font-size: 22px; }
+.view-sub{ margin:0; color: var(--ink-soft); font-size: 14px; }
+
+/* ============ ALERT BANNER ============ */
+.alert-banner{
+  background: linear-gradient(135deg, #FFF3E0, #FFE7E8); border: 2px solid var(--orange);
+  border-radius: var(--radius); padding: 16px 20px; margin-bottom: 22px;
+}
+.alert-banner-head{ display:flex; align-items:center; justify-content:space-between; }
+.alert-banner-title{ font-weight:700; color:#B5460F; font-size: 15.5px; }
+.alert-close{
+  background:none; border:none; font-size:16px; color:#B5460F; font-weight:700; padding:4px 8px;
+}
+.alert-list{ list-style:none; margin: 10px 0 0; padding:0; max-height: 220px; overflow-y:auto; }
+.alert-list li{
+  padding: 7px 4px; font-size: 14px; color:#5A3319; border-bottom: 1px solid rgba(181,70,15,.12);
+  display:flex; justify-content:space-between; gap:10px; flex-wrap:wrap;
+}
+.alert-list li:last-child{ border-bottom:none; }
+.alert-tag{ font-weight:700; font-size:12px; padding:2px 9px; border-radius:999px; flex-shrink:0; }
+.alert-tag-red{ background: var(--red); color:#fff; }
+.alert-tag-orange{ background: var(--orange); color:#fff; }
+.alert-tag-purple{ background: var(--purple); color:#fff; }
+
+/* ============ TOP-BAR STAT CARDS ============ */
+.summary-grid{ display:grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin-bottom: 24px; }
+.summary-card{
+  background: var(--white); border-radius: var(--radius); padding: 20px 22px; box-shadow: var(--shadow);
+  border-left: 6px solid transparent; transition: transform .15s;
+}
+.summary-card:hover{ transform: translateY(-3px); }
+.summary-top{ display:flex; align-items:center; gap:8px; margin-bottom: 10px; }
+.summary-dot{ width:10px; height:10px; border-radius:50%; display:inline-block; }
+.summary-title{ font-weight:600; font-size: 14px; color: var(--ink-soft); }
+.summary-num{ font-size: 32px; font-weight:700; font-family:'Kanit',sans-serif; line-height:1; }
+.summary-unit{ font-size: 13px; color: var(--ink-soft); margin-top:6px; }
+.card-red{ border-color: var(--red); }
+.card-red .summary-dot{ background: var(--red); }
+.card-red .summary-num{ color: var(--red); }
+.card-orange{ border-color: var(--orange); }
+.card-orange .summary-dot{ background: var(--orange); }
+.card-orange .summary-num{ color: var(--coral-deep); }
+.card-green{ border-color: var(--green); }
+.card-green .summary-dot{ background: var(--green); }
+.card-green .summary-num{ color: var(--green); }
+.card-purple{ border-color: var(--purple); }
+.card-purple .summary-dot{ background: var(--purple); }
+.card-purple .summary-num{ color: var(--purple-deep); }
+
+.report-summary-grid{ display:grid; grid-template-columns: repeat(2,1fr); gap:16px; margin: 4px 0 24px; }
+.mini-summary{ background:#fff; border-radius: var(--radius); padding:16px 20px; box-shadow: var(--shadow); }
+.mini-label{ font-size:13.5px; color:var(--ink-soft); font-weight:600; }
+.mini-num{ font-size:26px; font-weight:700; font-family:'Kanit',sans-serif; }
+.mini-unit{ font-size:12.5px; color:var(--ink-soft); }
+.mini-in .mini-num{ color: var(--teal); }
+.mini-out .mini-num{ color: var(--coral-deep); }
+
+/* ============ PANELS / TABLES ============ */
+.panel{ background: var(--white); border-radius: var(--radius); box-shadow: var(--shadow); padding: 22px 24px; margin-bottom: 22px; }
+.panel h3{ margin: 0 0 14px; color: var(--teal-deep); font-size: 16.5px; }
+.panel-toolbar{ display:flex; align-items:center; justify-content:space-between; gap:12px; flex-wrap:wrap; margin-bottom:14px; }
+.panel-toolbar h3{ margin:0; }
+#dash-search{ padding:9px 12px; border-radius:10px; border:2px solid var(--line); font-size:14px; min-width:220px; }
+.form-panel form{ display:flex; flex-direction:column; }
+.form-row{ display:flex; gap:16px; flex-wrap:wrap; margin-bottom: 4px; }
+.field{ flex:1; min-width: 180px; }
+
+.table-scroll{ overflow-x:auto; }
+.data-table{ width:100%; border-collapse: collapse; font-size: 14.5px; }
+.data-table th{
+  text-align:left; padding: 10px 12px; color: var(--teal-deep); font-weight:600;
+  border-bottom: 2px solid var(--teal-light); white-space:nowrap; font-size:13.5px;
+}
+.data-table td{ padding: 10px 12px; border-bottom: 1px solid var(--line); white-space:nowrap; }
+.data-table tbody tr:hover{ background: #F5FBF9; }
+.empty-state{ text-align:center; color: var(--ink-soft); padding: 22px 10px; font-size:14px; }
+
+.status-pill{
+  display:inline-block; padding: 4px 11px; border-radius: 999px; font-size: 12.5px; font-weight:700;
+}
+.pill-red{ background: var(--red-bg); color:#C4383D; }
+.pill-orange{ background: var(--orange-bg); color:#C06A0F; }
+.pill-green{ background: var(--green-bg); color:#2C8A46; }
+.row-red td:first-child{ border-left: 4px solid var(--red); }
+.row-orange td:first-child{ border-left: 4px solid var(--orange); }
+.row-green td:first-child{ border-left: 4px solid var(--green); }
+.pill-purple{ background: var(--purple-bg); color: var(--purple-deep); }
+.pill-row{ display:flex; gap:6px; flex-wrap:wrap; }
+
+.minqty-input-row{ display:flex; gap:10px; align-items:center; }
+.minqty-input-row input{ flex:1; }
+.btn-sm{ padding: 10px 14px; font-size: 13.5px; white-space:nowrap; }
+.minqty-field{ width: 90px; padding: 7px 10px; border-radius: 8px; border: 2px solid var(--line); font-size: 14px; }
+.minqty-field.low{ border-color: var(--red); background: var(--red-bg); }
+.minqty-save-mini{
+  background: var(--teal-light); color: var(--teal-deep); border:none; border-radius:8px;
+  padding: 6px 10px; font-size: 12.5px; font-weight:600;
+}
+.qty-low{ color: var(--red); font-weight:700; }
+
+.expiry-preview{
+  background: var(--teal-light); border-radius: 12px; padding: 12px 16px; margin: 6px 0 16px;
+}
+.expiry-preview-label{ font-size: 13px; font-weight:600; color: var(--teal-deep); }
+.expiry-preview-body-line{ font-size: 13.5px; color: var(--ink); margin-top: 4px; }
+.expiry-preview-warn{ color:#B5460F; font-weight:600; }
+.lot-hint{ font-size: 13px; color: var(--teal-deep); font-weight:600; margin: -4px 0 14px; min-height: 16px; }
+.lot-hint.warn{ color:#B5460F; }
+
+/* ============ RESPONSIVE ============ */
+@media (max-width: 900px){
+  .sidebar{ transform: translateX(-100%); }
+  .sidebar.open{ transform: translateX(0); }
+  .sidebar-overlay.show{ display:block; }
+  .topbar{ display:flex; }
+  .main-content{ margin-left:0; padding: 78px 18px 50px; }
+  .summary-grid{ grid-template-columns: 1fr 1fr; }
+  .report-summary-grid{ grid-template-columns: 1fr; }
+}
+@media (max-width: 560px){
+  .summary-grid{ grid-template-columns: 1fr; }
+}
+@media (max-width: 520px){
+  .login-card{ padding: 30px 22px; }
+  .view-header h2{ font-size: 19px; }
+}
+
+/* ============ PRINT / PDF ============ */
+#print-area{ display:none; }
+@media print{
+  body *{ visibility: hidden; }
+  #print-area, #print-area *{ visibility: visible; }
+  #print-area{
+    display:block; position: absolute; top:0; left:0; width:100%; padding: 10px 24px; color:#000;
+  }
+  #print-area h1{ font-family:'Kanit',sans-serif; color:#0F5C50; margin-bottom:2px; }
+  #print-area .print-sub{ color:#555; font-size:13px; margin-bottom:18px; }
+  #print-area table{ width:100%; border-collapse: collapse; margin-bottom: 22px; font-size: 12.5px; }
+  #print-area th, #print-area td{ border: 1px solid #999; padding: 6px 8px; text-align:left; }
+  #print-area th{ background:#EAF7F0; }
+  #print-area h3{ font-family:'Kanit',sans-serif; color:#0F5C50; margin: 18px 0 8px; }
+  .print-status-red{ color:#C4383D; font-weight:700; }
+  .print-status-orange{ color:#C06A0F; font-weight:700; }
+  .print-status-green{ color:#2C8A46; font-weight:700; }
+}
+
+/* ============ CUSTOM DATE INPUT & CALENDAR (always ค.ศ. / Gregorian) ============ */
+.date-input-custom{
+  cursor: pointer; background:#fff url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="%231E8C7A" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="3"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>') no-repeat right 14px center;
+  background-size: 18px 18px; padding-right: 42px;
+}
+.date-input-custom:focus{ border-color: var(--teal); box-shadow: 0 0 0 4px rgba(30,140,122,.12); }
+
+.cal-overlay{
+  position: fixed; inset:0; background: rgba(15,30,28,.45); z-index: 200;
+  display:flex; align-items:flex-end; justify-content:center;
+}
+.cal-overlay.hidden{ display:none; }
+.wheel-popup{
+  background:#fff; border-radius: 24px 24px 0 0; width:100%; max-width: 420px; padding: 0 0 20px;
+  box-shadow: 0 -8px 30px rgba(0,0,0,.2); animation: cal-slide-up .2s ease; overflow:hidden;
+}
+@media (min-width: 620px){
+  .cal-overlay{ align-items:center; }
+  .wheel-popup{ border-radius: 24px; }
+}
+@keyframes cal-slide-up{ from{ transform: translateY(30px); opacity:0; } to{ transform:none; opacity:1; } }
+
+/* ---------- Wheel picker header ---------- */
+.wheel-header{
+  display:flex; align-items:center; justify-content:space-between;
+  padding: 16px 18px; border-bottom: 1px solid var(--line);
+}
+.wheel-title{ font-family:'Kanit',sans-serif; font-weight:700; color: var(--teal-deep); font-size: 15.5px; }
+.wheel-text-btn{ background:none; border:none; font-size: 15px; font-weight:600; color: var(--ink-soft); padding: 4px 6px; }
+.wheel-done-btn{ color: var(--teal-deep); font-weight:700; }
+
+/* ---------- Wheel columns (day / month / year), always ค.ศ. ---------- */
+.wheel-area{
+  position: relative; display:flex; height: 220px; margin-top: 4px;
+}
+.wheel-highlight{
+  position:absolute; left:10px; right:10px; top:50%; transform: translateY(-50%);
+  height: 44px; background: var(--teal-light); border-radius: 12px; pointer-events:none; z-index:1;
+}
+.wheel-col{
+  flex:1; height: 220px; overflow-y:auto; scroll-snap-type: y mandatory; -webkit-overflow-scrolling:touch;
+  position:relative; z-index:2; scrollbar-width:none;
+  padding: 88px 0; /* (220 - 44) / 2, lets the first/last item scroll to the centered highlight */
+}
+.wheel-col::-webkit-scrollbar{ display:none; }
+.wheel-item{
+  height: 44px; display:flex; align-items:center; justify-content:center;
+  font-size: 16px; color: var(--ink-soft); scroll-snap-align:center; transition: font-size .1s, color .1s;
+}
+.wheel-item-active{ font-size: 19px; font-weight:700; color: var(--teal-deep); }
+
+.cal-footer{ padding: 14px 18px 0; }
+.cal-today-btn{
+  width:100%; border:none; border-radius: 999px; padding: 12px 16px; font-size: 14px; font-weight:700;
+  background: var(--teal-light); color: var(--teal-deep);
+}
+
+
+/* ============ SAVED NAME/WARD CHIP LIST (stock-out requester & ward management) ============ */
+.manage-list-label{ font-size: 13.5px; font-weight:600; color: var(--teal-deep); margin-bottom: 8px; }
+.name-chip-list{ display:flex; flex-wrap:wrap; gap:8px; min-height: 20px; }
+.name-chip{
+  display:inline-flex; align-items:center; gap:7px; background: var(--teal-light); color: var(--teal-deep);
+  border-radius: 999px; padding: 7px 8px 7px 14px; font-size: 13.5px; font-weight:600;
+}
+.name-chip-del{
+  background: rgba(255,255,255,.6); border:none; border-radius:50%; width:20px; height:20px;
+  font-size: 12px; line-height:1; color: var(--teal-deep); font-weight:700; flex-shrink:0;
+}
+.name-chip-del:active{ transform: scale(0.9); }
+.manage-list-empty{ font-size: 13px; color: var(--ink-soft); }
+
+</style>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
+<script>
+/*
+  ====================== ตั้งค่าการซิงค์ข้ามอุปกรณ์ (ไม่บังคับ) ======================
+  ถ้าอยากให้ "ล็อกอิน 1 อีเมล ใช้ได้ทั้งคอม โน้ตบุ๊ก มือถือ ไอแพด" ข้อมูลเดียวกันจริงๆ
+  ต้องเชื่อมกับฐานข้อมูลบนคลาวด์ฟรีของ Google ที่ชื่อ Firebase (ใช้เวลาตั้งค่าประมาณ 5 นาที)
+
+  วิธีตั้งค่า:
+  1. ไปที่ https://console.firebase.google.com เข้าสู่ระบบด้วย Gmail
+  2. กด "Add project" ตั้งชื่อโปรเจกต์ เช่น ward-inventory แล้วสร้างต่อจนเสร็จ
+  3. ในเมนูซ้าย ไปที่ Build > Firestore Database > กด Create database
+     - เลือกโหมด "Start in test mode" ก่อน (ปลอดภัยพอสำหรับเริ่มต้น) แล้วเลือก location ที่ใกล้ที่สุด (เช่น asia-southeast1)
+  4. ไปที่ Project settings (ไอคอนเฟือง) > เลื่อนลงมาที่ "Your apps" > กดไอคอน </> (Web)
+     - ตั้งชื่อแอป แล้วกด Register app จะได้ค่า config เป็นตัวเลข/ตัวอักษรออกมา
+  5. คัดลอกค่าที่ได้มาใส่แทนที่ด้านล่างนี้ทั้งหมด แล้วอัปโหลดไฟล์นี้ทับของเดิมใน GitHub
+
+  ถ้ายังไม่ตั้งค่า (ปล่อยเป็นค่าเริ่มต้นด้านล่าง) แอปจะยังใช้งานได้ปกติ
+  แต่ข้อมูลจะเก็บเฉพาะในเครื่อง/เบราว์เซอร์นั้นๆ เท่านั้น (ไม่ซิงค์ข้ามอุปกรณ์)
+  ===================================================================================
+*/
+const FIREBASE_CONFIG = {
+  apiKey: "AIzaSyBLAbn4ZEG1ZzvqSuPBSFhuag6ON6c0PoM",
+  authDomain: "ward-inventory-3cc86.firebaseapp.com",
+  projectId: "ward-inventory-3cc86",
+  storageBucket: "ward-inventory-3cc86.firebasestorage.app",
+  messagingSenderId: "1021166771183",
+  appId: "1:1021166771183:web:c87df5e234e480df21f41a"
+};
+
+</script>
+</head>
+<body>
+
+<!-- ============ LOGIN SCREEN ============ -->
+<div id="login-screen" class="login-wrap">
+  <div class="login-card">
+    <div class="login-emblem">
+      <div class="cute-badge cute-badge-lg">📋</div>
+    </div>
+    <h1>คลังพัสดุ</h1>
+    <p class="login-sub">ระบบเช็คของ เติมของ ใช้ของ และแจ้งเตือนวันหมดอายุ</p>
+
+    <form id="login-form">
+      <label class="field-label" for="login-email">อีเมลประจำวอร์ด</label>
+      <input type="email" id="login-email" placeholder="เช่น ward-medicine@hospital.go.th" required>
+
+      <label class="field-label" for="login-wardname">ชื่อวอร์ด</label>
+      <input type="text" id="login-wardname" placeholder="เช่น วอร์ดอายุรกรรมชาย" required>
+
+      <button type="submit" class="btn btn-primary btn-block">เข้าสู่ระบบ</button>
+    </form>
+    <p class="login-note" id="login-sync-note">💡 แต่ละอีเมลคือข้อมูลของแต่ละวอร์ด แยกจากกันโดยอัตโนมัติ</p>
+    <p class="login-loading hidden" id="login-loading">☁️ กำลังซิงค์ข้อมูล...</p>
+  </div>
+</div>
+
+<!-- ============ APP SCREEN ============ -->
+<div id="app-screen" class="app-wrap hidden">
+
+  <!-- Sidebar -->
+  <nav class="sidebar" id="sidebar">
+    <div class="brand">
+      <div class="cute-badge cute-badge-sm">📋</div>
+      <span>คลังพัสดุ</span>
+    </div>
+    <button class="nav-btn active" data-view="dashboard">
+      <span class="nav-ic">📊</span> แดชบอร์ด
+      <span class="nav-badge hidden" id="nav-alert-badge">0</span>
+    </button>
+    <button class="nav-btn" data-view="stockin">
+      <span class="nav-ic">📥</span> เติมพัสดุ
+    </button>
+    <button class="nav-btn" data-view="stockout">
+      <span class="nav-ic">📤</span> เบิกใช้พัสดุ
+    </button>
+    <button class="nav-btn" data-view="reports">
+      <span class="nav-ic">🗓️</span> สรุปรายเดือน / ค้นหา
+    </button>
+    <div class="sidebar-spacer"></div>
+    <div class="sync-status" id="sync-status">
+      <span class="sync-dot" id="sync-dot"></span>
+      <span id="sync-text">บันทึกในเครื่องนี้</span>
+    </div>
+    <button class="nav-btn logout-btn" id="logout-btn">
+      <span class="nav-ic">🚪</span> ออกจากระบบ
+    </button>
+  </nav>
+
+  <!-- Mobile top bar -->
+  <div class="topbar">
+    <button id="hamburger" class="hamburger" aria-label="เมนู">☰</button>
+    <div class="topbar-ward">
+      <span id="ward-name-display">วอร์ด</span>
+      <span class="topbar-email" id="ward-email-display"></span>
+    </div>
+    <span class="topbar-badge hidden" id="topbar-alert-badge">0</span>
+  </div>
+  <div class="sidebar-overlay" id="sidebar-overlay"></div>
+
+  <!-- Main content -->
+  <main class="main-content">
+
+    <!-- DASHBOARD -->
+    <section class="view active" id="view-dashboard">
+      <header class="view-header">
+        <div>
+          <h2>📊 แดชบอร์ดคลังพัสดุ</h2>
+          <p class="view-sub">ภาพรวมวันหมดอายุ แจ้งเตือนล่วงหน้า 120 วัน</p>
+        </div>
+        <button class="btn btn-ghost" id="dash-print-btn">🖨️ พิมพ์ / PDF</button>
+      </header>
+
+      <div class="alert-banner hidden" id="alert-banner">
+        <div class="alert-banner-head">
+          <span class="alert-banner-title">🔔 รายการที่ต้องดูแลด่วน</span>
+          <button class="alert-close" id="alert-close-btn">✕</button>
+        </div>
+        <ul class="alert-list" id="alert-list"></ul>
+      </div>
+
+      <div class="summary-grid">
+        <div class="summary-card card-red">
+          <div class="summary-top">
+            <span class="summary-dot"></span>
+            <span class="summary-title">หมดอายุแล้ว</span>
+          </div>
+          <div class="summary-num" id="sum-red-qty">0</div>
+          <div class="summary-unit">ชิ้น • <span id="sum-red-items">0</span> รายการ</div>
+        </div>
+        <div class="summary-card card-orange">
+          <div class="summary-top">
+            <span class="summary-dot"></span>
+            <span class="summary-title">ใกล้หมดอายุ (≤60 วัน)</span>
+          </div>
+          <div class="summary-num" id="sum-orange-qty">0</div>
+          <div class="summary-unit">ชิ้น • <span id="sum-orange-items">0</span> รายการ</div>
+        </div>
+        <div class="summary-card card-green">
+          <div class="summary-top">
+            <span class="summary-dot"></span>
+            <span class="summary-title">ยังไม่หมดอายุ</span>
+          </div>
+          <div class="summary-num" id="sum-green-qty">0</div>
+          <div class="summary-unit">ชิ้น • <span id="sum-green-items">0</span> รายการ</div>
+        </div>
+        <div class="summary-card card-purple">
+          <div class="summary-top">
+            <span class="summary-dot"></span>
+            <span class="summary-title">สต๊อกต่ำกว่ากำหนด</span>
+          </div>
+          <div class="summary-num" id="sum-low-items">0</div>
+          <div class="summary-unit">รายการที่ต้องเติมด่วน</div>
+        </div>
+      </div>
+
+      <div class="panel">
+        <div class="panel-toolbar">
+          <h3>🎯 ตั้งจำนวนขั้นต่ำของพัสดุ (แจ้งเตือนเมื่อคงเหลือน้อยกว่านี้)</h3>
+        </div>
+        <div class="table-scroll">
+          <table class="data-table" id="minqty-table">
+            <thead>
+              <tr><th>ชื่อพัสดุ</th><th>คงเหลือรวม</th><th>จำนวนขั้นต่ำ</th><th></th><th></th></tr>
+            </thead>
+            <tbody id="minqty-tbody"></tbody>
+          </table>
+          <p class="empty-state" id="minqty-empty">ยังไม่มีพัสดุให้ตั้งค่า</p>
+        </div>
+      </div>
+
+      <div class="panel">
+        <div class="panel-toolbar">
+          <h3>รายการพัสดุคงคลัง (เรียงตามวันหมดอายุ)</h3>
+          <input type="text" id="dash-search" placeholder="🔍 ค้นหาชื่อพัสดุ...">
+        </div>
+        <div class="table-scroll">
+          <table class="data-table" id="dash-table">
+            <thead>
+              <tr>
+                <th>สถานะ</th>
+                <th>ชื่อพัสดุ</th>
+                <th>จำนวนคงเหลือ</th>
+                <th>วันหมดอายุ</th>
+                <th>สถานะวัน</th>
+              </tr>
+            </thead>
+            <tbody id="dash-tbody"></tbody>
+          </table>
+          <p class="empty-state" id="dash-empty">ยังไม่มีพัสดุในคลัง ลองเพิ่มพัสดุที่หน้า "เติมพัสดุ" ได้เลย 📦</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- STOCK IN -->
+    <section class="view" id="view-stockin">
+      <header class="view-header">
+        <div>
+          <h2>📥 ระบบเติมพัสดุเข้าคลัง</h2>
+          <p class="view-sub">เพิ่มของใหม่ หรือเติมของเดิม พร้อมระบุวันหมดอายุ</p>
+        </div>
+      </header>
+
+      <div class="panel form-panel">
+        <form id="stockin-form">
+          <div class="form-row">
+            <div class="field">
+              <label class="field-label">เลือกพัสดุ</label>
+              <select id="stockin-item-select">
+                <option value="">-- เลือกพัสดุ --</option>
+                <option value="__new__">➕ เพิ่มพัสดุใหม่</option>
+              </select>
+            </div>
+            <div class="field hidden" id="stockin-newname-wrap">
+              <label class="field-label">ชื่อพัสดุใหม่</label>
+              <input type="text" id="stockin-newname" placeholder="เช่น ถุงมือยางไซส์ M">
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="field">
+              <label class="field-label">จำนวนขั้นต่ำ (แจ้งเตือนเมื่อคงเหลือน้อยกว่านี้)</label>
+              <div class="minqty-input-row">
+                <input type="number" id="stockin-minqty" min="0" step="1" placeholder="0 = ไม่กำหนด">
+                <button type="button" class="btn btn-ghost btn-sm" id="stockin-save-min-btn">💾 บันทึกขั้นต่ำ</button>
+              </div>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="field">
+              <label class="field-label">จำนวน (ชิ้น)</label>
+              <input type="number" id="stockin-qty" min="1" step="1" placeholder="0" required>
+            </div>
+            <div class="field">
+              <label class="field-label">วันหมดอายุ</label>
+              <input type="text" id="stockin-expiry" class="date-input-custom" placeholder="วว/ดด/ปปปป" readonly required>
+            </div>
+            <div class="field">
+              <label class="field-label">วันที่เติมเข้าคลัง</label>
+              <input type="text" id="stockin-date" class="date-input-custom" placeholder="วว/ดด/ปปปป" readonly required>
+            </div>
+          </div>
+          <button type="submit" class="btn btn-primary">➕ บันทึกการเติมพัสดุ</button>
+        </form>
+      </div>
+
+      <div class="panel">
+        <h3>ประวัติการเติมพัสดุล่าสุด</h3>
+        <div class="table-scroll">
+          <table class="data-table">
+            <thead>
+              <tr><th>วันที่เติม</th><th>ชื่อพัสดุ</th><th>จำนวน</th><th>วันหมดอายุ</th><th>ขั้นต่ำ</th><th></th></tr>
+            </thead>
+            <tbody id="stockin-tbody"></tbody>
+          </table>
+          <p class="empty-state" id="stockin-empty">ยังไม่มีประวัติการเติมพัสดุ</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- STOCK OUT -->
+    <section class="view" id="view-stockout">
+      <header class="view-header">
+        <div>
+          <h2>📤 ระบบเบิกใช้พัสดุ</h2>
+          <p class="view-sub">เลือกล็อต/วันหมดอายุที่หยิบมาใช้จริง ระบบจะแนะนำล็อตใกล้หมดอายุสุดให้ก่อน แต่เปลี่ยนได้เสมอ</p>
+        </div>
+      </header>
+
+      <div class="panel form-panel">
+        <form id="stockout-form">
+          <div class="form-row">
+            <div class="field">
+              <label class="field-label">เลือกพัสดุ</label>
+              <select id="stockout-item-select" required>
+                <option value="">-- เลือกพัสดุ --</option>
+              </select>
+            </div>
+            <div class="field">
+              <label class="field-label">คงเหลือรวมทุกล็อต</label>
+              <input type="text" id="stockout-available" value="—" disabled>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="field">
+              <label class="field-label">เลือกล็อต / วันหมดอายุที่ใช้จริง</label>
+              <select id="stockout-batch-select" required>
+                <option value="">-- เลือกพัสดุก่อน --</option>
+              </select>
+            </div>
+            <div class="field">
+              <label class="field-label">คงเหลือในล็อตนี้</label>
+              <input type="text" id="stockout-lot-available" value="—" disabled>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="field">
+              <label class="field-label">จำนวนที่ใช้ (ชิ้น)</label>
+              <input type="number" id="stockout-qty" min="1" step="1" placeholder="0" required>
+            </div>
+            <div class="field">
+              <label class="field-label">วันที่ใช้</label>
+              <input type="text" id="stockout-date" class="date-input-custom" placeholder="วว/ดด/ปปปป" readonly required>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="field">
+              <label class="field-label">ชื่อผู้เบิก</label>
+              <select id="stockout-requester-select" required>
+                <option value="">-- เลือกชื่อผู้เบิก --</option>
+                <option value="__new__">➕ เพิ่มชื่อใหม่</option>
+              </select>
+            </div>
+            <div class="field hidden" id="stockout-requester-new-wrap">
+              <label class="field-label">ชื่อผู้เบิก (ใหม่)</label>
+              <input type="text" id="stockout-requester-new" placeholder="ชื่อ-นามสกุล ผู้เบิกพัสดุ">
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="field">
+              <label class="field-label">วอร์ดที่เบิกใช้</label>
+              <select id="stockout-ward-select">
+                <option value="">-- เลือกวอร์ด --</option>
+                <option value="__new__">➕ เพิ่มวอร์ดใหม่</option>
+              </select>
+            </div>
+            <div class="field hidden" id="stockout-ward-new-wrap">
+              <label class="field-label">วอร์ด (ใหม่)</label>
+              <input type="text" id="stockout-ward-new" placeholder="เช่น MICU, อายุรกรรมชาย">
+            </div>
+          </div>
+          <p class="lot-hint" id="stockout-lot-hint"></p>
+          <button type="submit" class="btn btn-primary">✅ บันทึกการเบิกใช้</button>
+        </form>
+      </div>
+
+      <div class="panel">
+        <h3>ประวัติการเบิกใช้ล่าสุด</h3>
+        <div class="table-scroll">
+          <table class="data-table">
+            <thead>
+              <tr><th>วันที่ใช้</th><th>ชื่อพัสดุ</th><th>จำนวน</th><th>วันหมดอายุที่ตัดออก</th><th>ผู้เบิก</th><th>วอร์ด</th><th></th></tr>
+            </thead>
+            <tbody id="stockout-tbody"></tbody>
+          </table>
+          <p class="empty-state" id="stockout-empty">ยังไม่มีประวัติการเบิกใช้</p>
+        </div>
+      </div>
+
+      <div class="panel">
+        <h3>👤 จัดการรายชื่อผู้เบิก / วอร์ดที่บันทึกไว้</h3>
+        <p class="view-sub" style="margin:-6px 0 14px;">กดเครื่องหมาย ✕ เพื่อลบรายชื่อที่ไม่ต้องการออกจากตัวเลือก (ประวัติเก่าที่เคยบันทึกไว้จะไม่หายไป)</p>
+        <div class="form-row">
+          <div class="field">
+            <div class="manage-list-label">ชื่อผู้เบิกที่เคยบันทึก</div>
+            <div class="name-chip-list" id="requester-list"></div>
+          </div>
+          <div class="field">
+            <div class="manage-list-label">วอร์ดที่เคยบันทึก</div>
+            <div class="name-chip-list" id="ward-list"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- REPORTS -->
+    <section class="view" id="view-reports">
+      <header class="view-header">
+        <div>
+          <h2>🗓️ สรุปรายเดือน &amp; ค้นหาพัสดุ</h2>
+          <p class="view-sub">ดูยอดเติมเข้า-เบิกออกรายเดือน หรือค้นหาตามชื่อพัสดุ</p>
+        </div>
+        <button class="btn btn-ghost" id="report-print-btn">🖨️ พิมพ์ / PDF</button>
+      </header>
+
+      <div class="panel form-panel">
+        <div class="form-row">
+          <div class="field">
+            <label class="field-label">เดือน</label>
+            <select id="report-month">
+              <option value="">-- ทุกเดือน --</option>
+            </select>
+          </div>
+          <div class="field">
+            <label class="field-label">ปี</label>
+            <select id="report-year">
+              <option value="">-- ทุกปี --</option>
+            </select>
+          </div>
+          <div class="field">
+            <label class="field-label">ค้นหาชื่อพัสดุ / ผู้เบิก / วอร์ด</label>
+            <input type="text" id="report-search" placeholder="พิมพ์ชื่อพัสดุ ชื่อผู้เบิก หรือวอร์ด...">
+          </div>
+        </div>
+        <div class="btn-row">
+          <button class="btn btn-primary" id="report-filter-btn">🔍 แสดงผล</button>
+          <button class="btn btn-ghost" id="report-clear-btn">ล้างตัวกรอง</button>
+        </div>
+      </div>
+
+      <div class="report-summary-grid">
+        <div class="mini-summary mini-in">
+          <div class="mini-label">รวมเติมเข้าคลัง</div>
+          <div class="mini-num" id="report-total-in">0</div>
+          <div class="mini-unit">ชิ้น</div>
+        </div>
+        <div class="mini-summary mini-out">
+          <div class="mini-label">รวมเบิกออกจากคลัง</div>
+          <div class="mini-num" id="report-total-out">0</div>
+          <div class="mini-unit">ชิ้น</div>
+        </div>
+      </div>
+
+      <div class="panel">
+        <h3>📥 รายการเติมเข้าคลัง</h3>
+        <div class="table-scroll">
+          <table class="data-table">
+            <thead><tr><th>วันที่</th><th>ชื่อพัสดุ</th><th>จำนวน</th><th>วันหมดอายุ</th></tr></thead>
+            <tbody id="report-in-tbody"></tbody>
+          </table>
+          <p class="empty-state" id="report-in-empty">ไม่พบข้อมูล</p>
+        </div>
+      </div>
+
+      <div class="panel">
+        <h3>📤 รายการเบิกออกจากคลัง</h3>
+        <div class="table-scroll">
+          <table class="data-table">
+            <thead><tr><th>วันที่</th><th>ชื่อพัสดุ</th><th>จำนวน</th><th>วันหมดอายุที่ตัดออก</th><th>ผู้เบิก</th><th>วอร์ด</th></tr></thead>
+            <tbody id="report-out-tbody"></tbody>
+          </table>
+          <p class="empty-state" id="report-out-empty">ไม่พบข้อมูล</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+</div>
+
+<!-- ============ PRINT AREA (used for PDF export via browser print) ============ -->
+<div id="print-area"></div>
+
+<script>
+/* ================= CONSTANTS ================= */
+const WARDS_KEY = 'wardapp_wards_v1';
+const SESSION_KEY = 'wardapp_session_v1';
+const DATA_PREFIX = 'wardapp_data_v1_';
+const WARN_DAYS = 120; // advance-notice window
+
+const THAI_MONTHS = ['มกราคม','กุมภาพันธ์','มีนาคม','เมษายน','พฤษภาคม','มิถุนายน',
+  'กรกฎาคม','สิงหาคม','กันยายน','ตุลาคม','พฤศจิกายน','ธันวาคม'];
+
+let CURRENT_EMAIL = null;
+let CURRENT_WARD_NAME = null;
+let DATA = null;
+let ALERT_BANNER_DISMISSED = false;
+
+/* ================= HELPERS ================= */
+function uid(){ return Date.now().toString(36) + Math.random().toString(36).slice(2,8); }
+function todayISO(){ return new Date().toISOString().slice(0,10); }
+function daysBetween(iso){
+  const today = new Date(todayISO()+'T00:00:00');
+  const target = new Date(iso+'T00:00:00');
+  return Math.round((target - today) / 86400000);
+}
+function formatDateThai(iso){
+  // Displays DD/MM/YYYY in the Gregorian (ค.ศ.) calendar to match the date printed on supply packaging
+  if(!iso) return '-';
+  const [y, m, d] = iso.split('-');
+  if(!y || !m || !d) return '-';
+  return `${d}/${m}/${y}`;
+}
+function pad2(n){ return String(n).padStart(2,'0'); }
+
+/* ================= CUSTOM DATE PICKER (always Gregorian / ค.ศ., ignores device calendar settings) ================= */
+function getDateValue(id){
+  const el = document.getElementById(id);
+  return el ? (el.dataset.iso || '') : '';
+}
+function setDateValue(id, iso){
+  const el = document.getElementById(id);
+  if(!el) return;
+  el.dataset.iso = iso || '';
+  el.value = iso ? formatDateThai(iso) : '';
+}
+
+// Wheel picker: three scrollable columns (day / month / year), year always ค.ศ. (Gregorian),
+// independent of the device's regional calendar setting.
+let CAL_TARGET_ID = null;
+let CAL_SEL_DAY = null, CAL_SEL_MONTH = null, CAL_SEL_YEAR = null; // month is 0-11
+const WHEEL_ITEM_H = 44;
+const WHEEL_YEAR_SPAN_BACK = 10;
+const WHEEL_YEAR_SPAN_FWD = 15;
+
+function daysInMonthOf(year, month0){ return new Date(year, month0+1, 0).getDate(); }
+
+function ensureCalendarOverlay(){
+  let overlay = document.getElementById('cal-overlay');
+  if(overlay) return overlay;
+  overlay = document.createElement('div');
+  overlay.id = 'cal-overlay';
+  overlay.className = 'cal-overlay hidden';
+  overlay.innerHTML = `
+    <div class="wheel-popup">
+      <div class="wheel-header">
+        <button type="button" class="wheel-text-btn" id="cal-close">ปิด</button>
+        <span class="wheel-title">เลือกวันที่ (ค.ศ.)</span>
+        <button type="button" class="wheel-text-btn wheel-done-btn" id="cal-done">เสร็จสิ้น</button>
+      </div>
+      <div class="wheel-area">
+        <div class="wheel-highlight"></div>
+        <div class="wheel-col" id="wheel-day"></div>
+        <div class="wheel-col" id="wheel-month"></div>
+        <div class="wheel-col" id="wheel-year"></div>
+      </div>
+      <div class="cal-footer">
+        <button type="button" class="cal-today-btn" id="cal-today">📅 ไปวันนี้</button>
+      </div>
+    </div>
+  `;
+  document.body.appendChild(overlay);
+
+  overlay.addEventListener('click', function(ev){
+    if(ev.target === overlay) closeCalendarPopup();
+  });
+  document.getElementById('cal-close').addEventListener('click', closeCalendarPopup);
+  document.getElementById('cal-done').addEventListener('click', confirmCalendarPopup);
+  document.getElementById('cal-today').addEventListener('click', function(){
+    const t = new Date();
+    setWheelSelection(t.getFullYear(), t.getMonth(), t.getDate(), true);
+  });
+
+  ['wheel-day','wheel-month','wheel-year'].forEach(colId=>{
+    const col = document.getElementById(colId);
+    let scrollTimer = null;
+    col.addEventListener('scroll', function(){
+      clearTimeout(scrollTimer);
+      scrollTimer = setTimeout(()=> onWheelColumnSettled(colId), 120);
+    });
+  });
+  return overlay;
+}
+
+function buildWheelColumn(colId, items, selectedIndex){
+  const col = document.getElementById(colId);
+  col.innerHTML = '';
+  items.forEach((label, idx)=>{
+    const item = document.createElement('div');
+    item.className = 'wheel-item';
+    item.textContent = label;
+    item.dataset.index = idx;
+    col.appendChild(item);
+  });
+  // scroll so the selected item sits centered under the highlight band
+  col.scrollTop = selectedIndex * WHEEL_ITEM_H;
+  highlightCenteredItem(colId);
+}
+
+function highlightCenteredItem(colId){
+  const col = document.getElementById(colId);
+  const idx = Math.round(col.scrollTop / WHEEL_ITEM_H);
+  [...col.children].forEach((el,i)=> el.classList.toggle('wheel-item-active', i===idx));
+}
+
+function onWheelColumnSettled(colId){
+  const col = document.getElementById(colId);
+  let idx = Math.round(col.scrollTop / WHEEL_ITEM_H);
+  const max = col.children.length - 1;
+  if(idx < 0) idx = 0;
+  if(idx > max) idx = max;
+  // snap exactly in case of partial scroll
+  col.scrollTop = idx * WHEEL_ITEM_H;
+  highlightCenteredItem(colId);
+
+  if(colId === 'wheel-day'){
+    CAL_SEL_DAY = idx + 1;
+  } else if(colId === 'wheel-month'){
+    CAL_SEL_MONTH = idx;
+    rebuildDayWheelForCurrentMonthYear();
+  } else if(colId === 'wheel-year'){
+    CAL_SEL_YEAR = CAL_YEAR_LIST[idx];
+    rebuildDayWheelForCurrentMonthYear();
+  }
+}
+
+let CAL_YEAR_LIST = [];
+
+function rebuildDayWheelForCurrentMonthYear(){
+  const maxDay = daysInMonthOf(CAL_SEL_YEAR, CAL_SEL_MONTH);
+  if(CAL_SEL_DAY > maxDay) CAL_SEL_DAY = maxDay;
+  const dayItems = [];
+  for(let d=1; d<=maxDay; d++) dayItems.push(String(d));
+  buildWheelColumn('wheel-day', dayItems, CAL_SEL_DAY-1);
+}
+
+function setWheelSelection(year, month0, day, scrollInstant){
+  CAL_SEL_YEAR = year; CAL_SEL_MONTH = month0; CAL_SEL_DAY = day;
+
+  const todayYear = new Date().getFullYear();
+  CAL_YEAR_LIST = [];
+  for(let y=todayYear-WHEEL_YEAR_SPAN_BACK; y<=todayYear+WHEEL_YEAR_SPAN_FWD; y++) CAL_YEAR_LIST.push(y);
+  let yearIdx = CAL_YEAR_LIST.indexOf(year);
+  if(yearIdx === -1){ CAL_YEAR_LIST.push(year); CAL_YEAR_LIST.sort((a,b)=>a-b); yearIdx = CAL_YEAR_LIST.indexOf(year); }
+
+  buildWheelColumn('wheel-month', THAI_MONTHS, month0);
+  buildWheelColumn('wheel-year', CAL_YEAR_LIST.map(String), yearIdx);
+  rebuildDayWheelForCurrentMonthYear();
+}
+
+function confirmCalendarPopup(){
+  if(CAL_TARGET_ID && CAL_SEL_YEAR != null){
+    const iso = `${CAL_SEL_YEAR}-${pad2(CAL_SEL_MONTH+1)}-${pad2(CAL_SEL_DAY)}`;
+    setDateValue(CAL_TARGET_ID, iso);
+    const el = document.getElementById(CAL_TARGET_ID);
+    if(el) el.dispatchEvent(new Event('datechange'));
+  }
+  closeCalendarPopup();
+}
+
+function openCalendarPopup(inputId){
+  ensureCalendarOverlay();
+  CAL_TARGET_ID = inputId;
+  const current = getDateValue(inputId);
+  const base = current ? new Date(current+'T00:00:00') : new Date();
+  setWheelSelection(base.getFullYear(), base.getMonth(), base.getDate());
+  document.getElementById('cal-overlay').classList.remove('hidden');
+}
+function closeCalendarPopup(){
+  const overlay = document.getElementById('cal-overlay');
+  if(overlay) overlay.classList.add('hidden');
+  CAL_TARGET_ID = null;
+}
+function initDatePicker(inputId){
+  const el = document.getElementById(inputId);
+  if(!el) return;
+  el.addEventListener('click', function(){ openCalendarPopup(inputId); });
+}
+function esc(str){
+  const div = document.createElement('div');
+  div.textContent = str == null ? '' : String(str);
+  return div.innerHTML;
+}
+function normEmail(e){ return e.trim().toLowerCase(); }
+function emailDocId(email){ return email.replace(/[^a-z0-9@._-]/gi, '_'); }
+
+/* ================= FIREBASE (OPTIONAL CROSS-DEVICE SYNC) ================= */
+let FIREBASE_READY = false;
+let FIRESTORE = null;
+
+function initFirebase(){
+  try{
+    if(typeof FIREBASE_CONFIG === 'undefined') return;
+    if(!FIREBASE_CONFIG.apiKey || !FIREBASE_CONFIG.projectId) return; // not configured
+    if(typeof firebase === 'undefined') return;
+    firebase.initializeApp(FIREBASE_CONFIG);
+    FIRESTORE = firebase.firestore();
+    FIREBASE_READY = true;
+    document.getElementById('login-sync-note').textContent =
+      '💡 แต่ละอีเมลคือข้อมูลของแต่ละวอร์ด และซิงค์ข้อมูลข้ามอุปกรณ์ได้อัตโนมัติ ☁️';
+  }catch(e){
+    console.warn('Firebase init failed', e);
+    FIREBASE_READY = false;
+  }
+}
+
+function setSyncStatus(state){
+  // state: 'ok' | 'off' | 'syncing'
+  const el = document.getElementById('sync-status');
+  const text = document.getElementById('sync-text');
+  if(!el) return;
+  el.classList.remove('sync-ok','sync-off');
+  if(state === 'ok'){ el.classList.add('sync-ok'); text.textContent = 'ซิงค์ข้อมูลแล้ว ☁️'; }
+  else if(state === 'syncing'){ text.textContent = 'กำลังซิงค์...'; }
+  else { el.classList.add('sync-off'); text.textContent = FIREBASE_READY ? 'ออฟไลน์ (บันทึกในเครื่องนี้)' : 'บันทึกในเครื่องนี้เท่านั้น'; }
+}
+
+async function pushToCloud(){
+  if(!FIREBASE_READY || !CURRENT_EMAIL) return;
+  try{
+    setSyncStatus('syncing');
+    await FIRESTORE.collection('wards').doc(emailDocId(CURRENT_EMAIL)).set({
+      email: CURRENT_EMAIL,
+      data: DATA,
+      updatedAt: new Date().toISOString()
+    });
+    setSyncStatus('ok');
+  }catch(e){
+    console.warn('Cloud push failed', e);
+    setSyncStatus('off');
+  }
+}
+
+async function pullFromCloud(email){
+  if(!FIREBASE_READY) return null;
+  try{
+    const doc = await FIRESTORE.collection('wards').doc(emailDocId(email)).get();
+    if(doc.exists){
+      const remote = doc.data();
+      return remote.data || null;
+    }
+    return null;
+  }catch(e){
+    console.warn('Cloud pull failed', e);
+    return null;
+  }
+}
+
+/* ================= DATA LAYER ================= */
+function loadWards(){
+  try{ return JSON.parse(localStorage.getItem(WARDS_KEY)) || {}; }catch(e){ return {}; }
+}
+function saveWards(w){ localStorage.setItem(WARDS_KEY, JSON.stringify(w)); }
+
+function defaultData(){
+  return { items: [], batches: [], stockInLog: [], stockOutLog: [], requesterNames: [], wardNames: [] };
+}
+function loadLocalData(email){
+  try{
+    const raw = localStorage.getItem(DATA_PREFIX + email);
+    return raw ? JSON.parse(raw) : defaultData();
+  }catch(e){ return defaultData(); }
+}
+function saveData(){
+  localStorage.setItem(DATA_PREFIX + CURRENT_EMAIL, JSON.stringify(DATA));
+  pushToCloud();
+}
+
+/* ================= AUTH ================= */
+function initAuth(){
+  initFirebase();
+  const savedSession = localStorage.getItem(SESSION_KEY);
+  if(savedSession){
+    const wards = loadWards();
+    if(wards[savedSession]){
+      loginAs(savedSession, wards[savedSession].name);
+      return;
+    }
+  }
+  showLogin();
+}
+
+function showLogin(){
+  document.getElementById('login-screen').classList.remove('hidden');
+  document.getElementById('app-screen').classList.add('hidden');
+}
+
+async function loginAs(email, wardName){
+  CURRENT_EMAIL = email;
+
+  const loadingEl = document.getElementById('login-loading');
+  if(loadingEl) loadingEl.classList.remove('hidden');
+
+  // Try cloud first (source of truth when configured), fall back to local
+  let remoteData = null;
+  if(FIREBASE_READY){
+    remoteData = await pullFromCloud(email);
+  }
+  if(remoteData){
+    DATA = remoteData;
+    localStorage.setItem(DATA_PREFIX + email, JSON.stringify(DATA));
+  } else {
+    DATA = loadLocalData(email);
+  }
+  if(!DATA.items) DATA.items = [];
+  if(!DATA.batches) DATA.batches = [];
+  if(!DATA.stockInLog) DATA.stockInLog = [];
+  if(!DATA.stockOutLog) DATA.stockOutLog = [];
+  if(!DATA.requesterNames) DATA.requesterNames = [];
+  if(!DATA.wardNames) DATA.wardNames = [];
+  purgeOrphanBatches(); // clean up stock left behind by items that were already deleted
+
+  if(loadingEl) loadingEl.classList.add('hidden');
+
+  document.getElementById('ward-name-display').textContent = wardName;
+  document.getElementById('ward-email-display').textContent = email;
+  document.getElementById('login-screen').classList.add('hidden');
+  document.getElementById('app-screen').classList.remove('hidden');
+  localStorage.setItem(SESSION_KEY, email);
+
+  // remember this ward's own name as a saved choice, and default the "เบิกใช้" ward select to it
+  // (staff can still pick/add a different ward if lending supplies elsewhere)
+  CURRENT_WARD_NAME = wardName;
+  addToNameList('wardNames', wardName);
+
+  setSyncStatus(FIREBASE_READY ? 'ok' : 'off');
+
+  // If we had no remote copy yet but firebase is on, push local up so other devices can see it
+  if(FIREBASE_READY && !remoteData){ pushToCloud(); }
+
+  ALERT_BANNER_DISMISSED = false;
+  refreshAllViews();
+  switchView('dashboard');
+}
+
+document.getElementById('login-form').addEventListener('submit', function(ev){
+  ev.preventDefault();
+  const email = normEmail(document.getElementById('login-email').value);
+  const name = document.getElementById('login-wardname').value.trim();
+  if(!email || !name) return;
+  const wards = loadWards();
+  wards[email] = { name, email, updatedAt: todayISO() };
+  saveWards(wards);
+  loginAs(email, name);
+});
+
+document.getElementById('logout-btn').addEventListener('click', function(){
+  localStorage.removeItem(SESSION_KEY);
+  CURRENT_EMAIL = null; DATA = null;
+  document.getElementById('login-email').value = '';
+  document.getElementById('login-wardname').value = '';
+  showLogin();
+});
+
+/* ================= NAV / ROUTER ================= */
+document.querySelectorAll('.nav-btn[data-view]').forEach(btn=>{
+  btn.addEventListener('click', ()=> switchView(btn.dataset.view));
+});
+function switchView(view){
+  document.querySelectorAll('.nav-btn[data-view]').forEach(b=>b.classList.toggle('active', b.dataset.view===view));
+  document.querySelectorAll('.view').forEach(v=>v.classList.remove('active'));
+  document.getElementById('view-'+view).classList.add('active');
+  closeSidebar();
+  if(view === 'dashboard') renderDashboard();
+  if(view === 'stockin') renderStockIn();
+  if(view === 'stockout') renderStockOut();
+  if(view === 'reports') renderReports(true);
+}
+
+const sidebar = document.getElementById('sidebar');
+const overlay = document.getElementById('sidebar-overlay');
+document.getElementById('hamburger').addEventListener('click', ()=>{
+  sidebar.classList.add('open'); overlay.classList.add('show');
+});
+overlay.addEventListener('click', closeSidebar);
+function closeSidebar(){ sidebar.classList.remove('open'); overlay.classList.remove('show'); }
+
+/* ================= ITEM HELPERS ================= */
+function getOrCreateItem(name){
+  name = name.trim();
+  let item = DATA.items.find(i => i.name.toLowerCase() === name.toLowerCase());
+  if(!item){
+    item = { id: uid(), name, createdAt: todayISO(), minQty: 0, deleted: false };
+    DATA.items.push(item);
+  } else if(item.deleted){
+    // reviving a previously-deleted item because stock is being added under the same name again
+    item.deleted = false;
+  }
+  if(item.minQty === undefined) item.minQty = 0;
+  return item;
+}
+function itemName(id){
+  const it = DATA.items.find(i=>i.id===id);
+  return it ? it.name : '(ไม่พบชื่อพัสดุ)';
+}
+function totalAvailable(itemId){
+  return DATA.batches.filter(b=>b.itemId===itemId).reduce((s,b)=>s+b.qty,0);
+}
+function isLowStock(item){
+  if(item.deleted) return false;
+  return item.minQty && item.minQty > 0 && totalAvailable(item.id) <= item.minQty;
+}
+function activeItems(){
+  return DATA.items.filter(i => !i.deleted);
+}
+function deleteItem(itemId){
+  const item = DATA.items.find(i=>i.id===itemId);
+  if(!item) return;
+  const avail = totalAvailable(itemId);
+  const warnStock = avail > 0 ? `\n\n⚠️ ขณะนี้ยังมีของคงเหลืออยู่ ${avail} ชิ้น ของจำนวนนี้จะถูกลบออกจากคลังไปด้วย` : '';
+  if(!confirm(`ยืนยันลบพัสดุ "${item.name}" ออกจากระบบ?${warnStock}\n\nประวัติการเติม/เบิกใช้เดิมจะยังคงอยู่ในรายงานย้อนหลัง`)) return;
+  // remove all current stock batches for this item
+  DATA.batches = DATA.batches.filter(b => b.itemId !== itemId);
+  // soft-delete so historical log entries (stockInLog/stockOutLog) can still show the item's name
+  item.deleted = true;
+  saveData();
+  refreshAllViews();
+}
+
+// stock that still belongs to an active item (ignores leftovers of deleted items)
+function activeBatches(){
+  const activeIds = new Set(activeItems().map(i => i.id));
+  return DATA.batches.filter(b => b.qty > 0 && activeIds.has(b.itemId));
+}
+// remove batches whose item was deleted (or no longer exists); returns how many were removed
+function purgeOrphanBatches(){
+  const activeIds = new Set(activeItems().map(i => i.id));
+  const before = DATA.batches.length;
+  DATA.batches = DATA.batches.filter(b => activeIds.has(b.itemId));
+  const removed = before - DATA.batches.length;
+  if(removed > 0) saveData();
+  return removed;
+}
+
+/* ================= SAVED REQUESTER / WARD NAME LISTS (for the stock-out form) ================= */
+function addToNameList(listKey, name){
+  name = (name || '').trim();
+  if(!name) return;
+  if(!DATA[listKey]) DATA[listKey] = [];
+  if(!DATA[listKey].some(n => n.toLowerCase() === name.toLowerCase())){
+    DATA[listKey].push(name);
+  }
+}
+function removeFromNameList(listKey, name){
+  if(!DATA[listKey]) return;
+  DATA[listKey] = DATA[listKey].filter(n => n !== name);
+}
+
+function refreshRequesterWardSelects(){
+  const rSel = document.getElementById('stockout-requester-select');
+  const wSel = document.getElementById('stockout-ward-select');
+  if(!rSel || !wSel) return;
+  const keepR = rSel.value, keepW = wSel.value;
+
+  rSel.innerHTML = '<option value="">-- เลือกชื่อผู้เบิก --</option><option value="__new__">➕ เพิ่มชื่อใหม่</option>';
+  [...DATA.requesterNames].sort((a,b)=>a.localeCompare(b,'th')).forEach(n=>{
+    const o = document.createElement('option'); o.value = n; o.textContent = n; rSel.appendChild(o);
+  });
+
+  wSel.innerHTML = '<option value="">-- เลือกวอร์ด --</option><option value="__new__">➕ เพิ่มวอร์ดใหม่</option>';
+  [...DATA.wardNames].sort((a,b)=>a.localeCompare(b,'th')).forEach(n=>{
+    const o = document.createElement('option'); o.value = n; o.textContent = n; wSel.appendChild(o);
+  });
+
+  if(keepR && [...rSel.options].some(o=>o.value===keepR)) rSel.value = keepR;
+  if(keepW && [...wSel.options].some(o=>o.value===keepW)){
+    wSel.value = keepW;
+  } else if(CURRENT_WARD_NAME && [...wSel.options].some(o=>o.value===CURRENT_WARD_NAME)){
+    wSel.value = CURRENT_WARD_NAME; // default to this ward's own name
+  }
+}
+
+function renderNameListsPanel(){
+  const rList = document.getElementById('requester-list');
+  const wList = document.getElementById('ward-list');
+  if(!rList || !wList) return;
+  rList.innerHTML = '';
+  wList.innerHTML = '';
+
+  function buildChips(container, listKey){
+    const names = [...DATA[listKey]].sort((a,b)=>a.localeCompare(b,'th'));
+    if(names.length === 0){
+      const empty = document.createElement('span');
+      empty.className = 'manage-list-empty';
+      empty.textContent = 'ยังไม่มีรายการที่บันทึกไว้';
+      container.appendChild(empty);
+      return;
+    }
+    names.forEach(n=>{
+      const chip = document.createElement('span');
+      chip.className = 'name-chip';
+      const label = document.createElement('span');
+      label.textContent = n;
+      const delBtn = document.createElement('button');
+      delBtn.type = 'button';
+      delBtn.className = 'name-chip-del';
+      delBtn.textContent = '✕';
+      delBtn.addEventListener('click', function(){
+        if(!confirm(`ลบ "${n}" ออกจากรายการที่บันทึกไว้?\n\n(ประวัติการเบิกใช้เดิมที่เคยใช้ชื่อนี้จะยังอยู่ครบ ไม่หายไป)`)) return;
+        removeFromNameList(listKey, n);
+        saveData();
+        renderNameListsPanel();
+        refreshRequesterWardSelects();
+      });
+      chip.appendChild(label);
+      chip.appendChild(delBtn);
+      container.appendChild(chip);
+    });
+  }
+  buildChips(rList, 'requesterNames');
+  buildChips(wList, 'wardNames');
+}
+
+function categoryOf(days){
+  if(days < 0) return 'red';
+  if(days <= WARN_DAYS) return 'orange';
+  return 'green';
+}
+function categoryLabel(days, cat){
+  if(cat==='red') return `หมดอายุแล้ว ${Math.abs(days)} วัน`;
+  if(cat==='orange') return `เหลืออีก ${days} วัน`;
+  return `เหลืออีก ${days} วัน`;
+}
+function pillClass(cat){ return cat==='red'?'pill-red':cat==='orange'?'pill-orange':'pill-green'; }
+function rowClass(cat){ return cat==='red'?'row-red':cat==='orange'?'row-orange':'row-green'; }
+function statusText(cat){ return cat==='red'?'หมดอายุ':cat==='orange'?'ใกล้หมดอายุ':'ปกติ'; }
+
+/* ================= FEFO BREAKDOWN (shared by preview + actual deduction) ================= */
+function computeFefoBreakdown(itemId, qty){
+  const batches = DATA.batches.filter(b=>b.itemId===itemId).sort((a,b)=>a.expiryDate.localeCompare(b.expiryDate));
+  let remaining = qty;
+  const breakdown = [];
+  for(const b of batches){
+    if(remaining <= 0) break;
+    const take = Math.min(b.qty, remaining);
+    if(take > 0) breakdown.push({ expiryDate: b.expiryDate, qty: take });
+    remaining -= take;
+  }
+  return { breakdown, shortfall: remaining };
+}
+function breakdownToText(breakdown){
+  return breakdown.map(b => `${b.qty} ชิ้น (หมดอายุ ${formatDateThai(b.expiryDate)})`).join(', ');
+}
+
+/* ================= NOTIFICATIONS / ALERTS ================= */
+function computeAlerts(){
+  const alerts = [];
+  activeBatches().forEach(b=>{
+    const days = daysBetween(b.expiryDate);
+    const cat = categoryOf(days);
+    if(cat === 'red'){
+      alerts.push({ type:'red', text: `${itemName(b.itemId)} — หมดอายุแล้ว ${Math.abs(days)} วัน (คงเหลือ ${b.qty} ชิ้น)` });
+    } else if(cat === 'orange'){
+      alerts.push({ type:'orange', text: `${itemName(b.itemId)} — ใกล้หมดอายุใน ${days} วัน (คงเหลือ ${b.qty} ชิ้น)` });
+    }
+  });
+  DATA.items.forEach(it=>{
+    if(isLowStock(it)){
+      alerts.push({ type:'purple', text: `${it.name} — คงเหลือ ${totalAvailable(it.id)} ชิ้น (ต่ำกว่าขั้นต่ำ ${it.minQty} ชิ้น)` });
+    }
+  });
+  // sort: red first, then purple, then orange
+  const order = { red:0, purple:1, orange:2 };
+  alerts.sort((a,b)=> order[a.type]-order[b.type]);
+  return alerts;
+}
+
+function renderAlertBanner(){
+  const alerts = computeAlerts();
+  const banner = document.getElementById('alert-banner');
+  const list = document.getElementById('alert-list');
+  if(alerts.length === 0 || ALERT_BANNER_DISMISSED){
+    banner.classList.add('hidden');
+    return;
+  }
+  banner.classList.remove('hidden');
+  list.innerHTML = '';
+  alerts.slice(0,30).forEach(a=>{
+    const li = document.createElement('li');
+    const tagClass = a.type==='red'?'alert-tag-red':a.type==='purple'?'alert-tag-purple':'alert-tag-orange';
+    const tagText = a.type==='red'?'หมดอายุ':a.type==='purple'?'สต๊อกต่ำ':'ใกล้หมดอายุ';
+    li.innerHTML = `<span>${esc(a.text)}</span><span class="alert-tag ${tagClass}">${tagText}</span>`;
+    list.appendChild(li);
+  });
+}
+document.getElementById('alert-close-btn').addEventListener('click', ()=>{
+  ALERT_BANNER_DISMISSED = true;
+  document.getElementById('alert-banner').classList.add('hidden');
+});
+
+function updateGlobalBadges(){
+  const count = computeAlerts().length;
+  const navBadge = document.getElementById('nav-alert-badge');
+  const topBadge = document.getElementById('topbar-alert-badge');
+  [navBadge, topBadge].forEach(el=>{
+    if(!el) return;
+    if(count > 0){ el.textContent = count; el.classList.remove('hidden'); }
+    else { el.classList.add('hidden'); }
+  });
+}
+
+/* ================= DASHBOARD ================= */
+function renderDashboard(){
+  renderAlertBanner();
+  updateGlobalBadges();
+  renderMinQtyPanel();
+
+  const search = (document.getElementById('dash-search').value || '').trim().toLowerCase();
+  const rows = activeBatches()
+    .map(b=>{
+      const days = daysBetween(b.expiryDate);
+      const cat = categoryOf(days);
+      const item = DATA.items.find(i=>i.id===b.itemId);
+      return { ...b, name: item ? item.name : '(ไม่พบชื่อพัสดุ)', days, cat, low: item ? isLowStock(item) : false };
+    })
+    .filter(r => !search || r.name.toLowerCase().includes(search))
+    .sort((a,b)=> a.expiryDate.localeCompare(b.expiryDate));
+
+  // summary
+  const sums = { red:{qty:0,items:new Set()}, orange:{qty:0,items:new Set()}, green:{qty:0,items:new Set()} };
+  activeBatches().forEach(b=>{
+    const cat = categoryOf(daysBetween(b.expiryDate));
+    sums[cat].qty += b.qty;
+    sums[cat].items.add(b.itemId);
+  });
+  document.getElementById('sum-red-qty').textContent = sums.red.qty;
+  document.getElementById('sum-red-items').textContent = sums.red.items.size;
+  document.getElementById('sum-orange-qty').textContent = sums.orange.qty;
+  document.getElementById('sum-orange-items').textContent = sums.orange.items.size;
+  document.getElementById('sum-green-qty').textContent = sums.green.qty;
+  document.getElementById('sum-green-items').textContent = sums.green.items.size;
+  document.getElementById('sum-low-items').textContent = DATA.items.filter(isLowStock).length;
+
+  const tbody = document.getElementById('dash-tbody');
+  tbody.innerHTML = '';
+  document.getElementById('dash-empty').classList.toggle('hidden', rows.length>0);
+
+  rows.forEach(r=>{
+    const tr = document.createElement('tr');
+    tr.className = rowClass(r.cat);
+    const pills = [`<span class="status-pill ${pillClass(r.cat)}">${statusText(r.cat)}</span>`];
+    if(r.low) pills.push(`<span class="status-pill pill-purple">สต๊อกต่ำ</span>`);
+    tr.innerHTML = `
+      <td><div class="pill-row">${pills.join('')}</div></td>
+      <td>${esc(r.name)}</td>
+      <td>${r.qty} ชิ้น</td>
+      <td>${formatDateThai(r.expiryDate)}</td>
+      <td>${categoryLabel(r.days, r.cat)}</td>
+    `;
+    tbody.appendChild(tr);
+  });
+}
+document.getElementById('dash-search').addEventListener('input', renderDashboard);
+document.getElementById('dash-print-btn').addEventListener('click', ()=> printDashboard());
+
+function renderMinQtyPanel(){
+  const tbody = document.getElementById('minqty-tbody');
+  tbody.innerHTML = '';
+  const items = activeItems().sort((a,b)=>a.name.localeCompare(b.name,'th'));
+  document.getElementById('minqty-empty').classList.toggle('hidden', items.length>0);
+  items.forEach(it=>{
+    const avail = totalAvailable(it.id);
+    const low = isLowStock(it);
+    const tr = document.createElement('tr');
+    tr.innerHTML = `
+      <td>${esc(it.name)}</td>
+      <td class="${low?'qty-low':''}">${avail} ชิ้น</td>
+      <td><input type="number" min="0" step="1" class="minqty-field ${low?'low':''}" value="${it.minQty||0}" data-item-id="${it.id}"></td>
+      <td><button class="minqty-save-mini" data-save-min="${it.id}">💾 บันทึก</button></td>
+      <td><button class="btn-danger-mini" data-delete-item="${it.id}">🗑️ ลบพัสดุ</button></td>
+    `;
+    tbody.appendChild(tr);
+  });
+  tbody.querySelectorAll('[data-save-min]').forEach(btn=>{
+    btn.addEventListener('click', function(){
+      const id = this.dataset.saveMin;
+      const input = tbody.querySelector(`input[data-item-id="${id}"]`);
+      const val = parseInt(input.value, 10);
+      const item = DATA.items.find(i=>i.id===id);
+      if(item){
+        item.minQty = isNaN(val) || val < 0 ? 0 : val;
+        saveData();
+        renderDashboard();
+      }
+    });
+  });
+  tbody.querySelectorAll('[data-delete-item]').forEach(btn=>{
+    btn.addEventListener('click', function(){
+      deleteItem(this.dataset.deleteItem);
+    });
+  });
+}
+
+/* ================= STOCK IN ================= */
+function refreshItemSelects(){
+  const sel1 = document.getElementById('stockin-item-select');
+  const sel2 = document.getElementById('stockout-item-select');
+  const keep1 = sel1.value, keep2 = sel2.value;
+  sel1.innerHTML = '<option value="">-- เลือกพัสดุ --</option><option value="__new__">➕ เพิ่มพัสดุใหม่</option>';
+  sel2.innerHTML = '<option value="">-- เลือกพัสดุ --</option>';
+  activeItems().sort((a,b)=>a.name.localeCompare(b.name,'th')).forEach(it=>{
+    const o1 = document.createElement('option'); o1.value = it.id; o1.textContent = it.name; sel1.appendChild(o1);
+    const avail = totalAvailable(it.id);
+    const o2 = document.createElement('option'); o2.value = it.id; o2.textContent = `${it.name} (คงเหลือ ${avail})`; sel2.appendChild(o2);
+  });
+  if([...sel1.options].some(o=>o.value===keep1)) sel1.value = keep1;
+  if([...sel2.options].some(o=>o.value===keep2)) sel2.value = keep2;
+}
+
+document.getElementById('stockin-item-select').addEventListener('change', function(){
+  document.getElementById('stockin-newname-wrap').classList.toggle('hidden', this.value !== '__new__');
+  const minInput = document.getElementById('stockin-minqty');
+  if(this.value && this.value !== '__new__'){
+    const item = DATA.items.find(i=>i.id===this.value);
+    minInput.value = item ? (item.minQty || 0) : 0;
+  } else {
+    minInput.value = '';
+  }
+});
+
+document.getElementById('stockin-save-min-btn').addEventListener('click', function(){
+  const sel = document.getElementById('stockin-item-select');
+  const minInput = document.getElementById('stockin-minqty');
+  const val = parseInt(minInput.value, 10);
+  let item = null;
+  if(sel.value === '__new__'){
+    const newName = document.getElementById('stockin-newname').value.trim();
+    if(!newName){ alert('กรุณาระบุชื่อพัสดุใหม่ก่อนบันทึกขั้นต่ำ'); return; }
+    item = getOrCreateItem(newName);
+  } else if(sel.value){
+    item = DATA.items.find(i=>i.id===sel.value);
+  } else {
+    alert('กรุณาเลือกหรือระบุชื่อพัสดุก่อน'); return;
+  }
+  item.minQty = isNaN(val) || val < 0 ? 0 : val;
+  saveData();
+  refreshAllViews();
+  alert(`บันทึกจำนวนขั้นต่ำของ "${item.name}" เป็น ${item.minQty} ชิ้นแล้ว`);
+});
+
+document.getElementById('stockin-form').addEventListener('submit', function(ev){
+  ev.preventDefault();
+  const sel = document.getElementById('stockin-item-select');
+  const qty = parseInt(document.getElementById('stockin-qty').value, 10);
+  const expiry = getDateValue('stockin-expiry');
+  const date = getDateValue('stockin-date');
+  if(!qty || qty <= 0 || !expiry || !date) return;
+
+  let item;
+  if(sel.value === '__new__'){
+    const newName = document.getElementById('stockin-newname').value.trim();
+    if(!newName){ alert('กรุณาระบุชื่อพัสดุใหม่'); return; }
+    item = getOrCreateItem(newName);
+  } else if(sel.value){
+    item = DATA.items.find(i=>i.id===sel.value);
+  } else {
+    alert('กรุณาเลือกพัสดุ'); return;
+  }
+
+  const minInput = document.getElementById('stockin-minqty');
+  const minVal = parseInt(minInput.value, 10);
+  if(!isNaN(minVal) && minVal >= 0) item.minQty = minVal;
+
+  const batchId = uid();
+  DATA.batches.push({ id: batchId, itemId: item.id, qty, expiryDate: expiry, dateAdded: date });
+  DATA.stockInLog.push({ id: uid(), batchId, itemId: item.id, qty, expiryDate: expiry, date });
+  saveData();
+
+  this.reset();
+  document.getElementById('stockin-newname-wrap').classList.add('hidden');
+  setDateValue('stockin-expiry', ''); // clear stale picked date so the (required) field truly starts empty
+  setDateValue('stockin-date', todayISO());
+  document.getElementById('stockin-minqty').value = '';
+  refreshAllViews();
+});
+
+function renderStockIn(){
+  refreshItemSelects();
+  if(!getDateValue('stockin-date')) setDateValue('stockin-date', todayISO());
+  const tbody = document.getElementById('stockin-tbody');
+  tbody.innerHTML = '';
+  const logs = [...DATA.stockInLog].sort((a,b)=> b.date.localeCompare(a.date)).slice(0,25);
+  document.getElementById('stockin-empty').classList.toggle('hidden', logs.length>0);
+  logs.forEach(l=>{
+    const item = DATA.items.find(i=>i.id===l.itemId);
+    const tr = document.createElement('tr');
+    tr.innerHTML = `
+      <td>${formatDateThai(l.date)}</td>
+      <td>${esc(itemName(l.itemId))}</td>
+      <td>${l.qty} ชิ้น</td>
+      <td>${formatDateThai(l.expiryDate)}</td>
+      <td>${item && item.minQty ? item.minQty+' ชิ้น' : '—'}</td>
+      <td><button class="btn-danger-mini" data-undo-in="${l.id}">ลบ</button></td>
+    `;
+    tbody.appendChild(tr);
+  });
+  tbody.querySelectorAll('[data-undo-in]').forEach(b=>{
+    b.addEventListener('click', ()=> undoStockIn(b.dataset.undoIn));
+  });
+}
+function undoStockIn(logId){
+  if(!confirm('ยืนยันลบรายการเติมพัสดุนี้? ระบบจะตัดจำนวนออกจากคลังด้วย')) return;
+  const log = DATA.stockInLog.find(l=>l.id===logId);
+  if(!log) return;
+  const batch = DATA.batches.find(b=>b.id===log.batchId);
+  if(batch){
+    batch.qty -= log.qty;
+    if(batch.qty <= 0) DATA.batches = DATA.batches.filter(b=>b.id!==batch.id);
+  }
+  DATA.stockInLog = DATA.stockInLog.filter(l=>l.id!==logId);
+  saveData();
+  refreshAllViews();
+}
+
+/* ================= STOCK OUT ================= */
+function refreshStockoutBatchOptions(){
+  const itemId = document.getElementById('stockout-item-select').value;
+  const batchSel = document.getElementById('stockout-batch-select');
+  batchSel.innerHTML = '';
+  if(!itemId){
+    batchSel.innerHTML = '<option value="">-- เลือกพัสดุก่อน --</option>';
+    updateLotAvailableDisplay();
+    return;
+  }
+  const batches = DATA.batches.filter(b=>b.itemId===itemId && b.qty>0)
+    .sort((a,b)=>a.expiryDate.localeCompare(b.expiryDate));
+  if(batches.length === 0){
+    batchSel.innerHTML = '<option value="">-- ไม่มีของในคลัง --</option>';
+    updateLotAvailableDisplay();
+    return;
+  }
+  batches.forEach((b, idx)=>{
+    const days = daysBetween(b.expiryDate);
+    const cat = categoryOf(days);
+    const tag = idx === 0 ? ' ⭐ แนะนำ (ใกล้หมดอายุสุด)' : '';
+    const warn = cat === 'red' ? ' ⚠️ หมดอายุแล้ว' : '';
+    const o = document.createElement('option');
+    o.value = b.id;
+    o.textContent = `${b.qty} ชิ้น — หมดอายุ ${formatDateThai(b.expiryDate)}${warn}${tag}`;
+    batchSel.appendChild(o);
+  });
+  batchSel.selectedIndex = 0; // default to nearest-expiry, staff can change
+  updateLotAvailableDisplay();
+}
+
+function updateLotAvailableDisplay(){
+  const batchId = document.getElementById('stockout-batch-select').value;
+  const lotAvailEl = document.getElementById('stockout-lot-available');
+  const qtyInput = document.getElementById('stockout-qty');
+  const hint = document.getElementById('stockout-lot-hint');
+  if(!batchId){
+    lotAvailEl.value = '—';
+    qtyInput.removeAttribute('max');
+    hint.textContent = '';
+    hint.classList.remove('warn');
+    return;
+  }
+  const batch = DATA.batches.find(b=>b.id===batchId);
+  if(!batch){
+    lotAvailEl.value = '—';
+    qtyInput.removeAttribute('max');
+    hint.textContent = '';
+    return;
+  }
+  lotAvailEl.value = `${batch.qty} ชิ้น`;
+  qtyInput.setAttribute('max', batch.qty);
+  const days = daysBetween(batch.expiryDate);
+  const cat = categoryOf(days);
+  if(cat === 'red'){
+    hint.textContent = `⚠️ ล็อตนี้หมดอายุไปแล้ว ${Math.abs(days)} วัน — ควรแจ้งหัวหน้าวอร์ดก่อนใช้`;
+    hint.classList.add('warn');
+  } else if(cat === 'orange'){
+    hint.textContent = `📅 ล็อตนี้ใกล้หมดอายุ (เหลืออีก ${days} วัน) — หมดอายุ ${formatDateThai(batch.expiryDate)}`;
+    hint.classList.remove('warn');
+  } else {
+    hint.textContent = `📅 ล็อตนี้หมดอายุ ${formatDateThai(batch.expiryDate)} (เหลืออีก ${days} วัน)`;
+    hint.classList.remove('warn');
+  }
+}
+
+document.getElementById('stockout-item-select').addEventListener('change', function(){
+  const avail = this.value ? totalAvailable(this.value) : null;
+  document.getElementById('stockout-available').value = avail === null ? '—' : `${avail} ชิ้น`;
+  refreshStockoutBatchOptions();
+});
+document.getElementById('stockout-batch-select').addEventListener('change', updateLotAvailableDisplay);
+
+document.getElementById('stockout-requester-select').addEventListener('change', function(){
+  document.getElementById('stockout-requester-new-wrap').classList.toggle('hidden', this.value !== '__new__');
+});
+document.getElementById('stockout-ward-select').addEventListener('change', function(){
+  document.getElementById('stockout-ward-new-wrap').classList.toggle('hidden', this.value !== '__new__');
+});
+
+document.getElementById('stockout-form').addEventListener('submit', function(ev){
+  ev.preventDefault();
+  const itemId = document.getElementById('stockout-item-select').value;
+  const batchId = document.getElementById('stockout-batch-select').value;
+  const qty = parseInt(document.getElementById('stockout-qty').value, 10);
+  const date = getDateValue('stockout-date');
+  if(!itemId){ alert('กรุณาเลือกพัสดุ'); return; }
+  if(!batchId){ alert('กรุณาเลือกล็อต/วันหมดอายุที่ใช้'); return; }
+  if(!qty || qty <= 0 || !date) return;
+
+  const reqSel = document.getElementById('stockout-requester-select');
+  let requesterName = '';
+  if(reqSel.value === '__new__'){
+    requesterName = document.getElementById('stockout-requester-new').value.trim();
+    if(!requesterName){ alert('กรุณาระบุชื่อผู้เบิกใหม่'); return; }
+    addToNameList('requesterNames', requesterName);
+  } else if(reqSel.value){
+    requesterName = reqSel.value;
+  } else {
+    alert('กรุณาเลือกหรือระบุชื่อผู้เบิกพัสดุ'); return;
+  }
+
+  const wardSel = document.getElementById('stockout-ward-select');
+  let requestWard = '';
+  if(wardSel.value === '__new__'){
+    requestWard = document.getElementById('stockout-ward-new').value.trim();
+    if(requestWard) addToNameList('wardNames', requestWard);
+  } else if(wardSel.value){
+    requestWard = wardSel.value;
+  }
+
+  const batch = DATA.batches.find(b=>b.id===batchId);
+  if(!batch){ alert('ไม่พบล็อตนี้แล้ว กรุณาเลือกใหม่'); refreshStockoutBatchOptions(); return; }
+  if(qty > batch.qty){ alert(`ล็อตนี้คงเหลือเพียง ${batch.qty} ชิ้น ไม่สามารถเบิกเกินจำนวนที่มีได้`); return; }
+
+  const expiryDate = batch.expiryDate;
+  batch.qty -= qty;
+  if(batch.qty <= 0) DATA.batches = DATA.batches.filter(b=>b.id!==batch.id);
+
+  DATA.stockOutLog.push({
+    id: uid(), itemId, batchId, qty, date, expiryDate,
+    expirySummary: `${qty} ชิ้น (หมดอายุ ${formatDateThai(expiryDate)})`,
+    requesterName, requestWard
+  });
+  saveData();
+
+  this.reset();
+  document.getElementById('stockout-available').value = '—';
+  document.getElementById('stockout-lot-available').value = '—';
+  document.getElementById('stockout-lot-hint').textContent = '';
+  document.getElementById('stockout-requester-new-wrap').classList.add('hidden');
+  document.getElementById('stockout-ward-new-wrap').classList.add('hidden');
+  setDateValue('stockout-date', todayISO());
+  refreshAllViews();
+});
+
+function renderStockOut(){
+  refreshItemSelects();
+  refreshStockoutBatchOptions();
+  refreshRequesterWardSelects();
+  renderNameListsPanel();
+  if(!getDateValue('stockout-date')) setDateValue('stockout-date', todayISO());
+  const tbody = document.getElementById('stockout-tbody');
+  tbody.innerHTML = '';
+  const logs = [...DATA.stockOutLog].sort((a,b)=> b.date.localeCompare(a.date)).slice(0,25);
+  document.getElementById('stockout-empty').classList.toggle('hidden', logs.length>0);
+  logs.forEach(l=>{
+    const tr = document.createElement('tr');
+    const expiryInfo = l.expiryDate ? formatDateThai(l.expiryDate) : (l.expirySummary || (l.breakdown ? breakdownToText(l.breakdown) : '—'));
+    tr.innerHTML = `
+      <td>${formatDateThai(l.date)}</td>
+      <td>${esc(itemName(l.itemId))}</td>
+      <td>${l.qty} ชิ้น</td>
+      <td>${esc(expiryInfo)}</td>
+      <td>${esc(l.requesterName || '—')}</td>
+      <td>${esc(l.requestWard || '—')}</td>
+      <td><button class="btn-danger-mini" data-undo-out="${l.id}">ลบ</button></td>
+    `;
+    tbody.appendChild(tr);
+  });
+  tbody.querySelectorAll('[data-undo-out]').forEach(b=>{
+    b.addEventListener('click', ()=> undoStockOut(b.dataset.undoOut));
+  });
+}
+function undoStockOut(logId){
+  if(!confirm('ยืนยันลบรายการเบิกใช้นี้? ระบบจะคืนจำนวนกลับเข้าคลัง')) return;
+  const log = DATA.stockOutLog.find(l=>l.id===logId);
+  if(!log) return;
+  // if the item was already deleted from the system, remove only the history line and do NOT put stock back
+  const logItem = DATA.items.find(i=>i.id===log.itemId);
+  if(!logItem || logItem.deleted){
+    DATA.stockOutLog = DATA.stockOutLog.filter(l=>l.id!==logId);
+    saveData();
+    refreshAllViews();
+    alert('พัสดุนี้ถูกลบออกจากระบบแล้ว จึงลบเฉพาะประวัติ ไม่คืนของเข้าคลัง');
+    return;
+  }
+  if(log.expiryDate){
+    // Restore into the same expiry lot if it still exists, otherwise recreate it
+    let batch = DATA.batches.find(b=>b.itemId===log.itemId && b.expiryDate===log.expiryDate);
+    if(batch){
+      batch.qty += log.qty;
+    } else {
+      DATA.batches.push({ id: log.batchId || uid(), itemId: log.itemId, qty: log.qty, expiryDate: log.expiryDate, dateAdded: todayISO() });
+    }
+  } else if(log.breakdown && log.breakdown.length){
+    log.breakdown.forEach(part=>{
+      let batch = DATA.batches.find(b=>b.itemId===log.itemId && b.expiryDate===part.expiryDate);
+      if(batch){
+        batch.qty += part.qty;
+      } else {
+        DATA.batches.push({ id: uid(), itemId: log.itemId, qty: part.qty, expiryDate: part.expiryDate, dateAdded: todayISO() });
+      }
+    });
+  } else {
+    let existing = DATA.batches.filter(b=>b.itemId===log.itemId).sort((a,b)=>a.expiryDate.localeCompare(b.expiryDate));
+    if(existing.length){
+      existing[0].qty += log.qty;
+    } else {
+      DATA.batches.push({ id: uid(), itemId: log.itemId, qty: log.qty, expiryDate: todayISO(), dateAdded: todayISO() });
+    }
+  }
+  DATA.stockOutLog = DATA.stockOutLog.filter(l=>l.id!==logId);
+  saveData();
+  refreshAllViews();
+}
+
+/* ================= REPORTS ================= */
+function populateReportFilters(){
+  const monthSel = document.getElementById('report-month');
+  const yearSel = document.getElementById('report-year');
+  if(monthSel.options.length <= 1){
+    THAI_MONTHS.forEach((m,idx)=>{
+      const o = document.createElement('option'); o.value = idx+1; o.textContent = m; monthSel.appendChild(o);
+    });
+  }
+  const years = new Set();
+  DATA.stockInLog.forEach(l=>years.add(l.date.slice(0,4)));
+  DATA.stockOutLog.forEach(l=>years.add(l.date.slice(0,4)));
+  years.add(todayISO().slice(0,4));
+  const keep = yearSel.value;
+  yearSel.innerHTML = '<option value="">-- ทุกปี --</option>';
+  [...years].sort().reverse().forEach(y=>{
+    const o = document.createElement('option'); o.value = y; o.textContent = y; yearSel.appendChild(o);
+  });
+  if([...yearSel.options].some(o=>o.value===keep)) yearSel.value = keep;
+}
+
+function renderReports(){
+  populateReportFilters();
+  const month = document.getElementById('report-month').value;
+  const year = document.getElementById('report-year').value;
+  const search = (document.getElementById('report-search').value || '').trim().toLowerCase();
+
+  function matches(log){
+    if(search){
+      const nameHit = itemName(log.itemId).toLowerCase().includes(search);
+      const requesterHit = (log.requesterName||'').toLowerCase().includes(search);
+      const wardHit = (log.requestWard||'').toLowerCase().includes(search);
+      if(!nameHit && !requesterHit && !wardHit) return false;
+    }
+    if(year && log.date.slice(0,4) !== year) return false;
+    if(month && parseInt(log.date.slice(5,7),10) !== parseInt(month,10)) return false;
+    return true;
+  }
+
+  const inLogs = DATA.stockInLog.filter(matches).sort((a,b)=>b.date.localeCompare(a.date));
+  const outLogs = DATA.stockOutLog.filter(matches).sort((a,b)=>b.date.localeCompare(a.date));
+
+  document.getElementById('report-total-in').textContent = inLogs.reduce((s,l)=>s+l.qty,0);
+  document.getElementById('report-total-out').textContent = outLogs.reduce((s,l)=>s+l.qty,0);
+
+  const inBody = document.getElementById('report-in-tbody');
+  inBody.innerHTML = '';
+  document.getElementById('report-in-empty').classList.toggle('hidden', inLogs.length>0);
+  inLogs.forEach(l=>{
+    const tr = document.createElement('tr');
+    tr.innerHTML = `<td>${formatDateThai(l.date)}</td><td>${esc(itemName(l.itemId))}</td><td>${l.qty} ชิ้น</td><td>${formatDateThai(l.expiryDate)}</td>`;
+    inBody.appendChild(tr);
+  });
+
+  const outBody = document.getElementById('report-out-tbody');
+  outBody.innerHTML = '';
+  document.getElementById('report-out-empty').classList.toggle('hidden', outLogs.length>0);
+  outLogs.forEach(l=>{
+    const tr = document.createElement('tr');
+    const expiryInfo = l.expiryDate ? formatDateThai(l.expiryDate) : (l.expirySummary || (l.breakdown ? breakdownToText(l.breakdown) : '—'));
+    tr.innerHTML = `<td>${formatDateThai(l.date)}</td><td>${esc(itemName(l.itemId))}</td><td>${l.qty} ชิ้น</td><td>${esc(expiryInfo)}</td><td>${esc(l.requesterName || '—')}</td><td>${esc(l.requestWard || '—')}</td>`;
+    outBody.appendChild(tr);
+  });
+}
+document.getElementById('report-filter-btn').addEventListener('click', ()=> renderReports());
+document.getElementById('report-clear-btn').addEventListener('click', ()=>{
+  document.getElementById('report-month').value = '';
+  document.getElementById('report-year').value = '';
+  document.getElementById('report-search').value = '';
+  renderReports();
+});
+document.getElementById('report-print-btn').addEventListener('click', ()=> printReports());
+
+/* ================= PDF (BROWSER PRINT) EXPORT ================= */
+function printDashboard(){
+  const rows = activeBatches().map(b=>{
+    const days = daysBetween(b.expiryDate);
+    const cat = categoryOf(days);
+    return { name: itemName(b.itemId), qty: b.qty, expiry: b.expiryDate, days, cat };
+  }).sort((a,b)=>a.expiry.localeCompare(b.expiry));
+
+  let html = `<h1>คลังพัสดุวอร์ด - แดชบอร์ด</h1>
+  <div class="print-sub">วอร์ด: ${esc(document.getElementById('ward-name-display').textContent)} • พิมพ์เมื่อ ${formatDateThai(todayISO())}</div>
+  <table><thead><tr><th>สถานะ</th><th>ชื่อพัสดุ</th><th>จำนวนคงเหลือ</th><th>วันหมดอายุ</th><th>รายละเอียด</th></tr></thead><tbody>`;
+  rows.forEach(r=>{
+    const cls = r.cat==='red'?'print-status-red':r.cat==='orange'?'print-status-orange':'print-status-green';
+    html += `<tr><td class="${cls}">${statusText(r.cat)}</td><td>${esc(r.name)}</td><td>${r.qty} ชิ้น</td><td>${formatDateThai(r.expiry)}</td><td>${categoryLabel(r.days,r.cat)}</td></tr>`;
+  });
+  html += `</tbody></table>`;
+
+  const lowItems = DATA.items.filter(isLowStock);
+  if(lowItems.length){
+    html += `<h3>🎯 พัสดุที่ต่ำกว่าจำนวนขั้นต่ำ</h3><table><thead><tr><th>ชื่อพัสดุ</th><th>คงเหลือ</th><th>ขั้นต่ำที่กำหนด</th></tr></thead><tbody>`;
+    lowItems.forEach(it=>{
+      html += `<tr><td>${esc(it.name)}</td><td>${totalAvailable(it.id)} ชิ้น</td><td>${it.minQty} ชิ้น</td></tr>`;
+    });
+    html += `</tbody></table>`;
+  }
+
+  document.getElementById('print-area').innerHTML = html;
+  window.print();
+}
+
+function printReports(){
+  const month = document.getElementById('report-month').value;
+  const year = document.getElementById('report-year').value;
+  const search = (document.getElementById('report-search').value || '').trim().toLowerCase();
+  function matches(log){
+    if(search){
+      const nameHit = itemName(log.itemId).toLowerCase().includes(search);
+      const requesterHit = (log.requesterName||'').toLowerCase().includes(search);
+      const wardHit = (log.requestWard||'').toLowerCase().includes(search);
+      if(!nameHit && !requesterHit && !wardHit) return false;
+    }
+    if(year && log.date.slice(0,4) !== year) return false;
+    if(month && parseInt(log.date.slice(5,7),10) !== parseInt(month,10)) return false;
+    return true;
+  }
+  const inLogs = DATA.stockInLog.filter(matches).sort((a,b)=>a.date.localeCompare(b.date));
+  const outLogs = DATA.stockOutLog.filter(matches).sort((a,b)=>a.date.localeCompare(b.date));
+  const label = (month ? THAI_MONTHS[parseInt(month,10)-1] : 'ทุกเดือน') + ' ' + (year ? year : 'ทุกปี') +
+                (search ? ` • ค้นหา: "${esc(search)}"` : '');
+
+  let html = `<h1>คลังพัสดุวอร์ด - สรุปรายเดือน</h1>
+  <div class="print-sub">วอร์ด: ${esc(document.getElementById('ward-name-display').textContent)} • ช่วง: ${label} • พิมพ์เมื่อ ${formatDateThai(todayISO())}</div>
+  <h3>📥 เติมเข้าคลัง (รวม ${inLogs.reduce((s,l)=>s+l.qty,0)} ชิ้น)</h3>
+  <table><thead><tr><th>วันที่</th><th>ชื่อพัสดุ</th><th>จำนวน</th><th>วันหมดอายุ</th></tr></thead><tbody>`;
+  inLogs.forEach(l=>{ html += `<tr><td>${formatDateThai(l.date)}</td><td>${esc(itemName(l.itemId))}</td><td>${l.qty} ชิ้น</td><td>${formatDateThai(l.expiryDate)}</td></tr>`; });
+  html += `</tbody></table>
+  <h3>📤 เบิกออกจากคลัง (รวม ${outLogs.reduce((s,l)=>s+l.qty,0)} ชิ้น)</h3>
+  <table><thead><tr><th>วันที่</th><th>ชื่อพัสดุ</th><th>จำนวน</th><th>วันหมดอายุที่ตัดออก</th><th>ผู้เบิก</th><th>วอร์ด</th></tr></thead><tbody>`;
+  outLogs.forEach(l=>{
+    const expiryInfo = l.expiryDate ? formatDateThai(l.expiryDate) : (l.expirySummary || (l.breakdown ? breakdownToText(l.breakdown) : '—'));
+    html += `<tr><td>${formatDateThai(l.date)}</td><td>${esc(itemName(l.itemId))}</td><td>${l.qty} ชิ้น</td><td>${esc(expiryInfo)}</td><td>${esc(l.requesterName || '—')}</td><td>${esc(l.requestWard || '—')}</td></tr>`;
+  });
+  html += `</tbody></table>`;
+  document.getElementById('print-area').innerHTML = html;
+  window.print();
+}
+
+/* ================= GLOBAL REFRESH ================= */
+function refreshAllViews(){
+  refreshItemSelects();
+  refreshRequesterWardSelects();
+  if(document.getElementById('view-stockout').classList.contains('active')){
+    refreshStockoutBatchOptions();
+    renderNameListsPanel();
+  }
+  renderDashboard();
+}
+
+/* ================= INIT ================= */
+initDatePicker('stockin-expiry');
+initDatePicker('stockin-date');
+initDatePicker('stockout-date');
+setDateValue('stockin-date', todayISO());
+setDateValue('stockout-date', todayISO());
+initAuth();
+
+</script>
+</body>
+</html>
